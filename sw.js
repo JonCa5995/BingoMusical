@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'bingo-musical-v7';
+const CACHE_VERSION = 'bingo-musical-v11';
 
 const PRECACHE = [
     './',
