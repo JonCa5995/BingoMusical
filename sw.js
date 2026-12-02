@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'bingo-musical-v11';
+const CACHE_VERSION = 'bingo-musical-v12';
 
 const PRECACHE = [
     './',
@@ -35,6 +35,7 @@ const PRECACHE = [
     'js/app.js',
     'js/bingoCartonGenerator.js',
     'js/constants.js',
+    'js/decorativeIcon.js',
     'js/messages.js',
     'js/projection.js',
     'js/utils.js',

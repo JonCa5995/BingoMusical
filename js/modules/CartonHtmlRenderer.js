@@ -2,7 +2,6 @@ import {
     CARTONS_PER_PRINT_PAGE,
     CELL_TYPE,
     CELLS_PER_ROW,
-    DECORATIVE_ICON_PATH,
     DEFAULT_PRINT_PRIMARY_COLOR,
     DEFAULT_PRINT_SECONDARY_COLOR,
     ICON_TYPE,
@@ -10,8 +9,9 @@ import {
 } from '../constants.js';
 import {escapeHTML, gameNameOrDefault} from '../utils.js';
 import {TEXT} from '../messages.js';
+import {DECORATIVE_ICON_SRC} from '../decorativeIcon.js';
 
-export const DECORATIVE_ICON_HTML = `<img class="image-icon" src="${DECORATIVE_ICON_PATH}" alt="${TEXT.document.decorativeAlt}">`;
+export const DECORATIVE_ICON_HTML = `<img class="image-icon" src="${DECORATIVE_ICON_SRC}" alt="${TEXT.document.decorativeAlt}">`;
 
 export class CartonHtmlRenderer {
     generatePrintableHTML(cartones, config = {}) {

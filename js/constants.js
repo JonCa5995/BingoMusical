@@ -85,7 +85,6 @@ export const DEFAULT_SONGS_FOLDER = 'canciones/';
 export const AUDIO_FILE_EXTENSION = '.mp3';
 export const AUDIO_EXTENSIONS = /\.(mp3|wav|ogg|oga|m4a|aac|flac|opus|weba)$/i;
 export const LOGO_PATH = 'icon.png';
-export const DECORATIVE_ICON_PATH = 'img/icon-decorative.svg';
 export const STORAGE_PREFIX = 'bingoMusical_';
 export const SETTINGS_FILE_TYPE = 'settings';
 export const SETTINGS_FILE_VERSION = 1;
